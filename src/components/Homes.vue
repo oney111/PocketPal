@@ -43,7 +43,7 @@
 
 <!-- 结尾 -->
  <div class="github">
-  <p>my github:...</p>
+  <p>my github: https://github.com/oney111/PocketPal</p>
  </div>
  </div>
 
