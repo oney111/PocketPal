@@ -149,8 +149,11 @@ left: 87px;
 .list{
 
   display: flex;
-  gap: 40px;
-  margin-left: 70px;
+  gap: 80px;
+  margin: 0px auto;
+  width: 100%;
+  max-width: 1400px;
+  justify-content: center;
 }
 .box{
   color: var(--nav-text);

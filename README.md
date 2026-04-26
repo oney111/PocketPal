@@ -93,6 +93,10 @@ fetch发送请求 获取三天的天气 配置成一个复杂对象数组
 
 
 
+## word
+用localstorage来储存投稿内容，这样刷新也不会被丢失。展开运算符...来合并投稿句子和原有句子。
+onmounted挂载，一加载就实行 
+v-modal双向绑定+localstorage+数组更新
 
 
 
